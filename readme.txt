@@ -1,11 +1,10 @@
 
-
 ## Quiz App 
 
 This is a simple JavaScript Quiz Application.
 It displays multiple-choice questions one by one, lets the user select an answer, and finally shows the total score.
 
-### Features
+## Features
 
 * Shows questions and answer choices dynamically
 * Checks if the selected answer is correct
