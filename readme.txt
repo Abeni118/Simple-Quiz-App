@@ -1,7 +1,7 @@
 
 # Quiz App 
 
--This is a simple JavaScript Quiz Application.It displays multiple-choice questions one by one, lets the user select an answer, and finally shows the total score.
+This is a simple JavaScript Quiz Application.It displays multiple-choice questions one by one, lets the user select an answer, and finally shows the total score.
 
 ## Features
 
@@ -9,8 +9,8 @@
 - Checks if the selected answer is correct
 - Counts the user’s score
 - Shows “Next” button to move to the next question
-* Shows final score at the end
-* Allows the user to restart the quiz again
+- Shows final score at the end
+- Allows the user to restart the quiz again
 
 ## How It Works
 
@@ -22,7 +22,7 @@
 6. The “Test Yourself Again” button restarts the quiz.
 
 
-### How To Use
+ How To Use
 
 1. Open the index.html file in any browser
 2. Click start and answer questions
