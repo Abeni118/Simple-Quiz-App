@@ -1,5 +1,5 @@
 # Quiz App  
-
+ 
 A simple **JavaScript Quiz Application** that displays multiple-choice questions one by one, lets users select answers, and shows the final score.
 
 ## Features
