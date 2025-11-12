@@ -1,19 +1,18 @@
 
-## Quiz App 
+# Quiz App 
 
-This is a simple JavaScript Quiz Application.
-It displays multiple-choice questions one by one, lets the user select an answer, and finally shows the total score.
+-This is a simple JavaScript Quiz Application.It displays multiple-choice questions one by one, lets the user select an answer, and finally shows the total score.
 
 ## Features
 
-* Shows questions and answer choices dynamically
-* Checks if the selected answer is correct
-* Counts the user’s score
-* Shows “Next” button to move to the next question
+- Shows questions and answer choices dynamically
+- Checks if the selected answer is correct
+- Counts the user’s score
+- Shows “Next” button to move to the next question
 * Shows final score at the end
 * Allows the user to restart the quiz again
 
-### How It Works
+## How It Works
 
 1. When the page loads, the quiz starts with question 1.
 2. The user selects an answer.
