@@ -1,31 +1,47 @@
+# 🎯 Quiz App  
 
-# Quiz App 
+A simple **JavaScript Quiz Application** that displays multiple-choice questions one by one, lets users select answers, and shows the final score.
 
-This is a simple JavaScript Quiz Application.It displays multiple-choice questions one by one, lets the user select an answer, and finally shows the total score.
+---
 
-## Features
+## ✨ Features
 
-- Shows questions and answer choices dynamically
-- Checks if the selected answer is correct
-- Counts the user’s score
-- Shows “Next” button to move to the next question
-- Shows final score at the end
-- Allows the user to restart the quiz again
-
-## How It Works
-
-1. When the page loads, the quiz starts with question 1.
-2. The user selects an answer.
-3. The app checks if that answer is correct or wrong.
-4. The user clicks “Next” to go to the next question.
-5. After the last question, the score page appears.
-6. The “Test Yourself Again” button restarts the quiz.
+- 🧩 Displays questions and answer choices dynamically  
+- ✅ Checks if the selected answer is correct  
+- 🧮 Tracks and displays the user’s score  
+- ⏭️ “Next” button to move to the next question  
+- 🏁 Shows final score at the end  
+- 🔁 “Restart Quiz” option to try again  
 
 
- How To Use
+## ⚙️ How It Works
 
-1. Open the index.html file in any browser
-2. Click start and answer questions
-3. At the end, see your score
-4. Click restart to try again
+1. When the page loads, the quiz starts with **Question 1**.  
+2. The user selects an answer.  
+3. The app checks whether it’s **correct or wrong**.  
+4. The user clicks **“Next”** to move forward.  
+5. After the last question, the **final score** appears.  
+6. The **“Test Yourself Again”** button restarts the quiz.  
+
+
+## 🚀 How To Use
+
+1. Open the `index.html` file in your browser.  
+2. Click **Start** and answer the questions.  
+3. At the end, check your **score**.  
+4. Click **Restart** to try again.  
+
+---
+
+## 🧠 Technologies Used
+
+- HTML  
+- CSS  
+- JavaScript  
+
+
+
+
+
+
 
